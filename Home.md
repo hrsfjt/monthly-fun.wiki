@@ -1,4 +1,4 @@
-# Monthly Fun!!!
+**Monthly Fun!!!** Wiki.
 
 ## Index
 
